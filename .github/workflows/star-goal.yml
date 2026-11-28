@@ -12,6 +12,13 @@ jobs:
         run: |
           n=$(gh api "users/${{ github.repository_owner }}/repos?per_page=100" --jq '[.[]|select(.name|test("recomp";"i"))|.stargazers_count]|add')
           GOAL=$(( (n / 500 + 1) * 500 ))
-          sed -i "s#<!--stars-->.*<!--/stars-->#<!--stars--><img alt=\"Recomp stars\" src=\"https://img.shields.io/badge/Recomp%20stars-$n%20%2F%20$GOAL-yellow?style=for-the-badge\&logo=github\"><!--/stars-->#" README.md
+          w=$(( 496 * n / GOAL ))
+          cat > stars.svg <<EOF
+          <svg xmlns="http://www.w3.org/2000/svg" width="500" height="32">
+          <rect x="2" y="2" width="496" height="28" rx="14" fill="#d0d7de"/>
+          <rect x="2" y="2" width="$w" height="28" rx="14" fill="#e3b341"/>
+          <text x="250" y="21" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#24292f">★ $n / $GOAL recomp stars</text>
+          </svg>
+          EOF
           git diff --quiet && exit
           git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -am "Update star goal ($n)" && git push

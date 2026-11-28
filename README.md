@@ -6,7 +6,7 @@
 
 ## My projects
 
-<!--stars--><img alt="Recomp stars" src="https://img.shields.io/badge/Recomp%20stars-2419%20%2F%202500-yellow?style=for-the-badge&logo=github"><!--/stars-->
+<img alt="Recomp star goal" src="stars.svg">
 
 ### Original Xbox Recompilation
 
