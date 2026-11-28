@@ -24,7 +24,7 @@
 | **[Xbox 360 XEX Recomp](https://github.com/TGP482/Xbox360XEXRecomp)** | A tool for statically recompiling Xbox 360 games into native executables. |
 | **[Far Cry Instincts: Predator - XEX Recomp](https://github.com/TGP482/FCIP-XEXRecomp)** | An unofficial PC port of Far Cry Instincts: Predator via static recompilation. |
 
-### Overall Recomp Stars
+### Total Recomp Stars
 
 <img alt="Recomp star goal" src="stars.svg">
 
