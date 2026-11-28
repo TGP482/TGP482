@@ -6,6 +6,8 @@
 
 ## My projects
 
+Recomp stars
+
 <img alt="Recomp star goal" src="stars.svg">
 
 ### Original Xbox Recompilation
