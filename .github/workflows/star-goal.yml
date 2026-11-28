@@ -1,0 +1,17 @@
+name: star-goal
+on:
+  schedule: [{cron: '0 */6 * * *'}]
+  workflow_dispatch:
+permissions: {contents: write}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          n=$(gh api "users/${{ github.repository_owner }}/repos?per_page=100" --jq '[.[]|select(.name|test("recomp";"i"))|.stargazers_count]|add')
+          GOAL=$(( (n / 500 + 1) * 500 ))
+          sed -i "s#<!--stars-->.*<!--/stars-->#<!--stars-->![Recomp stars](https://img.shields.io/badge/Recomp%20stars-$n%20%2F%20$GOAL-yellow?style=for-the-badge\&logo=github)<!--/stars-->#" README.md
+          git diff --quiet && exit
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -am "Update star goal ($n)" && git push
