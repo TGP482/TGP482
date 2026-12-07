@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="32">
 <rect x="2" y="2" width="496" height="28" rx="14" fill="#d0d7de"/>
-<rect x="2" y="2" width="435" height="28" rx="14" fill="#e3b341"/>
-<text x="250" y="21" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#24292f">2632 / 3000</text>
+<rect x="2" y="2" width="438" height="28" rx="14" fill="#e3b341"/>
+<text x="250" y="21" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#24292f">2654 / 3000</text>
 </svg>
