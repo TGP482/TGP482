@@ -1,6 +1,6 @@
 name: star-goal
 on:
-  schedule: [{cron: '0 */6 * * *'}]
+  schedule: [{cron: '0 12 * * 1'}]
   workflow_dispatch:
 permissions: {contents: write}
 jobs:
