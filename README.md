@@ -34,5 +34,7 @@
 | Project | Description |
 |---|---|
 | **[Far Cry 2 - Jackal Fix](https://github.com/TGP482/FC2JackalFix)** | A major patch for Far Cry 2, fixing bugs and adding gameplay improvements. |
+| **[Call of Duty - Pavlov Fix](https://github.com/TGP482/CallofDuty-PavlovFix)** | A major patch for Call of Duty and United Offensive, fixing bugs and adding gameplay improvements. |
+| **[Call of Duty 2 - Overlord Fix](https://github.com/TGP482/CallofDuty2-OverlordFix)** | A major patch for Call of Duty 2, fixing bugs and adding gameplay improvements. |
 | **[XIII - Mongoose Fix](https://github.com/TGP482/XIII-MongooseFix)** | A patch for XIII (2003), fixing bugs and adding improvements. |
 | **[Sniper: Ghost Warrior - Fusion Fix](https://github.com/Fusion-Fix/SniperGhostWarrior.FusionFix)** | This project aims to fix or address some issues in Sniper: Ghost Warrior. |
